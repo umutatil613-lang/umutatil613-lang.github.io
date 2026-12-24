@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UMUT | Personal</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ background:#080808;
+ color:white;
+ font-family:Arial,sans-serif;
+ min-height:100vh;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+}
+.container{padding:25px}
+.circle{
+ width:120px;height:120px;
+ border:2px solid #ff2020;
+ border-radius:50%;
+ display:grid;place-items:center;
+ margin:auto;
+ font-size:45px;color:red;
+ box-shadow:0 0 35px red;
+ animation:glow 2s infinite alternate;
+}
+h1{font-size:45px;letter-spacing:5px}
+h1 span{color:#ff2020}
+p{color:#aaa;line-height:1.8}
+.links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+a{
+ color:white;text-decoration:none;
+ border:1px solid #f22;
+ border-radius:25px;
+ padding:13px 22px;
+}
+a:hover{background:#e11}
+footer{color:#555;margin-top:55px}
+@keyframes glow{
+ to{box-shadow:0 0 60px red}
+}
+</style>
+</head>
+<body>
+<div class="container">
+ <div class="circle">U</div>
+ <h1>HELLO <span>WORLD</span></h1>
+ <p>Welcome to my personal universe.<br>
+ This is my own space on the internet.</p>
+ <div class="links">
+  <a href="https://instagram.com/">Instagram</a>
+  <a href="https://tiktok.com/">TikTok</a>
+ </div>
+ <footer>© 2026 UMUT</footer>
+</div>
+</body>
+</html>
